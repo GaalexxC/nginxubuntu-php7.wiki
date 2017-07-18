@@ -1,3 +1,3 @@
-## Welcome to the nginxubuntu-php7 wiki
+## Nginx-Ubuntu for PHP7
 
 
